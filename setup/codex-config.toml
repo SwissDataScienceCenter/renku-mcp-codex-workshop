@@ -1,0 +1,10 @@
+mcp_oauth_callback_port = 8484
+mcp_oauth_callback_url  = "http://localhost:8484/callback"
+
+[mcp_servers.renku]
+url = "https://mcp-renkulab.dev.renku.ch/mcp"
+
+[mcp_servers.renku.oauth]
+client_id     = "renku-mcp"
+callback_port = 8484
+callback_url  = "http://localhost:8484/callback"

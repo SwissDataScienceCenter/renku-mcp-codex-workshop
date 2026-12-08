@@ -1,0 +1,10 @@
+# Build settings for RenkuLab "build from code" (Cloud Native Buildpacks).
+# Pre-installs the Codex CLI in the session image (renku/coding-agent buildpack).
+# The version is pinned to the one the workshop config was verified with.
+[_]
+schema-version = "0.2"
+id = "renku-mcp-codex-workshop"
+
+[[io.buildpacks.build.env]]
+name = "BP_RENKU_AI_AGENTS"
+value = "codex@0.174.0"

@@ -1,0 +1,9 @@
+# Codex state: login tokens must never be committed
+.codex/
+**/auth.json
+*.token
+
+# Python / editor clutter
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

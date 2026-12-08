@@ -1,0 +1,2 @@
+# Intentionally empty: selects the Python builder on RenkuLab.
+# The workshop only needs bash, curl, a terminal and the Codex CLI.
