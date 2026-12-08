@@ -58,7 +58,7 @@ you a plan and wait for your "go" before it creates anything.
 Building an environment takes about 3 to 15 minutes; the agent waits for it and tells
 you the result.
 
-## 4. Bring your own software
+## 4. Bring your own environment
 
 For research code with specific software needs, let RenkuLab **build the
 session image from your repository**. You do not write a Dockerfile: RenkuLab
@@ -70,7 +70,6 @@ and watches the build for you through the MCP server.
 | `requirements.txt` | Python packages with pip |
 | `pyproject.toml` + `uv.lock` or `poetry.lock` | Python project with uv or Poetry |
 | `environment.yml` | Conda packages. Use `conda-forge` (and `bioconda`) with `nodefaults`: a build that uses the `defaults` channel fails. |
-| `pixi.toml` + `pixi.lock` | Pixi environment |
 | `renv.lock` | R packages (Bioconductor too) |
 | `Brewfile` | Command-line tools from Homebrew |
 | `project.toml` with `[com.heroku.buildpacks.deb-packages]` | System (apt) packages |
@@ -97,6 +96,8 @@ The build failed. Show me the relevant lines of the build log and suggest a fix 
 After you push a fix to your repository, ask the agent to rebuild the launcher's
 environment from the new commit, or use **Rebuild** in the RenkuLab UI.
 
+In cases with special software needs (e.g. Matlab, visualization tools, etc.) you can interact with the agent to get an external image built in your GitHub repository.
+
 ## 5. Check it
 
 1. Open the project URL the agent gives you.
@@ -106,15 +107,14 @@ environment from the new commit, or use **Rebuild** in the RenkuLab UI.
 
 ## 6. Share it
 
-- **With everyone:** a public project can be opened by any RenkuLab user. Ask
-  the agent to make it public; it asks you to confirm first.
+- **With everyone:** a public project can be opened by any RenkuLab user. 
 - **With specific people:** add them as members on the project's settings page
   in the RenkuLab UI (the MCP tools cannot add members).
 - **With your lab:** create the project in your group's namespace; group
   members get access automatically.
 
 Swap project URLs with a neighbour and launch each other's sessions: they get
-the same code, data and software you have, without installing anything.
+the same code, data and environment you have, without installing anything.
 
 ## Troubleshooting
 
