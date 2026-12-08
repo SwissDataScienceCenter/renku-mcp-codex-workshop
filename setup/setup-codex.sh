@@ -90,9 +90,10 @@ cat <<EOF
       codex mcp login renku --no-browser
     1. Open the printed URL in your laptop browser, log in with your
        RenkuLab account.
-    2. The browser lands on a localhost:8484 page that fails to load.
-       This is expected.
-    3. Copy that full URL from the address bar and paste it here.
+    2. The browser lands on a localhost:8484 page that fails to load
+       ("Could not connect to the server"). This is expected.
+    3. Within a minute, copy that full URL from the address bar and
+       paste it at the "Callback URL" prompt (input is hidden), Enter.
 
  Then run  codex , type  /mcp , and try: "List my Renku projects."
 ========================================================================

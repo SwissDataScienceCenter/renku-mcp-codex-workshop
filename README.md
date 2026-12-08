@@ -56,8 +56,13 @@ codex mcp login renku --no-browser
 ```
 
 1. Open the printed URL in your laptop browser and log in with your RenkuLab account.
-2. The browser lands on a `localhost:...` page that fails to load: **this is expected**.
-3. Copy that full URL from the address bar and paste it into the terminal.
+2. The browser lands on a `localhost:8484/callback?...` page that fails to load
+   ("Could not connect to the server", "This site can't be reached", "Unable to
+   connect"): **this is expected, your login worked**.
+3. Copy that full URL from the address bar and paste it into the terminal at the
+   `Callback URL (input hidden):` prompt (nothing is shown while you paste), then
+   press Enter. Do this within about a minute: the code in the URL expires
+   quickly. If it has expired, press Ctrl+C and run the command again.
 
 ## Step 5: Use it
 
