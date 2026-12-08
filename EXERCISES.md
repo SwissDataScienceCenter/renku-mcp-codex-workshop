@@ -129,3 +129,7 @@ Delete my project workshop-<yourname>.
 Deleting cannot be undone, so double-check the project name.
 
 **Verify:** the project no longer appears under **My projects**.
+
+---
+
+**Next:** part 2, [bring your own project](BRING-YOUR-OWN-PROJECT.md).

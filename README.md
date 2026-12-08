@@ -6,7 +6,13 @@ talks to RenkuLab through the **Renku MCP server**, using your usual
 renkulab.io account.
 
 Any agent that supports remote MCP servers with OAuth can be used. This guide
-describes two setups; the [exercises](EXERCISES.md) are the same for both.
+describes two setups; everything after the setup is the same for both.
+
+The workshop has two parts:
+
+1. **Get to know the Renku MCP tools:** setup (below), then the [exercises](EXERCISES.md).
+2. **Bring your own project:** set up your own code, data and software on
+   RenkuLab with a prompt template: [BRING-YOUR-OWN-PROJECT.md](BRING-YOUR-OWN-PROJECT.md).
 
 | | **Option A: Codex in a RenkuLab session** | **Option B: Claude Code on your laptop** |
 |---|---|---|
