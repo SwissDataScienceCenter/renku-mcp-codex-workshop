@@ -1,4 +1,4 @@
-# Exercises
+# Part 1: Exercises
 
 Start your agent in the workshop folder and type each prompt:
 
