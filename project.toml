@@ -3,7 +3,7 @@
 # The version is pinned to the one the workshop config was verified with.
 [_]
 schema-version = "0.2"
-id = "renku-mcp-codex-workshop"
+id = "renku-mcp-workshop"
 
 [[io.buildpacks.build.env]]
 name = "BP_RENKU_AI_AGENTS"

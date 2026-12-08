@@ -1,11 +1,18 @@
 # Exercises
 
-Run `codex` in the terminal and type each prompt. Keep prompts short: the free
-ChatGPT plan has usage limits.
+Start your agent in the workshop folder and type each prompt:
 
-> **Read every tool-call approval before you accept it.** Codex shows which
-> Renku tool it wants to call and with which values. Say no if it is not what
-> you asked for.
+| Setup | Start the agent | List the Renku tools |
+|---|---|---|
+| Option A: Codex in a RenkuLab session | `codex` | `/mcp` |
+| Option B: Claude Code on your laptop | `claude` | `/mcp`, then select **renku** |
+
+Keep prompts short: free and paid plans both have usage limits.
+
+> **Read every tool-call approval before you accept it.** Your agent shows which
+> Renku tool it wants to call and with which values (Codex: an approval prompt;
+> Claude Code: "Do you want to proceed?"). Say no if it is not what you asked
+> for. Avoid "always allow" options for tools that create, change or delete.
 
 Replace `<yourname>` with a short name of your own (lowercase, no spaces).
 
@@ -21,9 +28,9 @@ What can you do with the Renku MCP tools? Short list, please.
 
 **You should see:** a summary of the tool groups: projects, groups, data
 connectors, session launchers, sessions, environments and builds.
-No approval is needed; nothing changes.
+Nothing changes in RenkuLab.
 
-**Verify:** type `/mcp` in Codex to see the same tools listed under `renku`.
+**Verify:** type `/mcp` in your agent to see the same tools listed under `renku`.
 
 ---
 
@@ -43,7 +50,8 @@ Show the details of the project <namespace>/<slug>.
 
 **You should see:** your username (`get_current_user`), a list of projects
 (`list_projects`) and the details of one project: description, repositories,
-visibility (`get_project_by_slug`).
+visibility (`get_project_by_slug`). Read-only tools may run without asking,
+depending on your agent's settings.
 
 **Verify:** on renkulab.io, open **Dashboard → My projects** and the project page.
 
@@ -57,7 +65,7 @@ visibility (`get_project_by_slug`).
 Create a private Renku project named workshop-<yourname> in my own namespace.
 ```
 
-**You should see:** Codex looks up your namespace (`list_namespaces`), asks
+**You should see:** the agent looks up your namespace (`list_namespaces`), asks
 you to approve `create_project`, and returns the new project's ID and link.
 
 **Verify:** open the link, or go to `https://renkulab.io/p/<your-username>/workshop-<yourname>`.
@@ -98,8 +106,12 @@ the **Sessions** section shows the new launcher.
 Read example/analysis.py. Update the description of workshop-<yourname> to explain what this script does, and add 3 matching keywords.
 ```
 
-**You should see:** Codex reads the file locally, then calls `get_project`
-and `update_project` with a new description and keywords.
+**You should see:** the agent reads the file in the workshop folder (Claude
+Code may first ask permission to read it), then calls `get_project` and
+`update_project` with a new description and keywords.
+
+Option B: the file is there only if you started the agent in the workshop
+folder (step B1). Otherwise, point it to any script of your own.
 
 **Verify:** the project page shows the new description and keywords.
 
@@ -113,7 +125,7 @@ and `update_project` with a new description and keywords.
 Delete my project workshop-<yourname>.
 ```
 
-**You should see:** Codex asks for confirmation before `delete_project`.
+**You should see:** the agent asks for confirmation before `delete_project`.
 Deleting cannot be undone, so double-check the project name.
 
 **Verify:** the project no longer appears under **My projects**.
