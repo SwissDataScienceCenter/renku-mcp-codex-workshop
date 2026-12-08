@@ -81,9 +81,10 @@ cat <<EOF
  Setup complete. Two manual steps remain:
 
  A) Sign in to ChatGPT (device code)
-      codex
-    Choose "Sign in with Device Code", open the link on your laptop,
-    enter the code. Then quit Codex with  /quit
+      codex login --device-auth
+    Open the printed link on your laptop, sign in to ChatGPT and enter
+    the one-time code. (Do NOT use the "Sign in with ChatGPT" browser
+    login: it cannot reach this session.)
 
  B) Log in to Renku  (in this plain terminal, NOT inside Codex)
       codex mcp login renku --no-browser

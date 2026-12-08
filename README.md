@@ -36,15 +36,16 @@ two steps.
 ## Step 3: Sign in to ChatGPT (device code)
 
 ```bash
-codex
+codex login --device-auth
 ```
 
-Choose **Sign in with Device Code**, open the link on your laptop and enter the
-code. Then quit Codex:
+Open the printed link (`https://auth.openai.com/codex/device`) on your laptop,
+sign in to ChatGPT and enter the one-time code shown in the terminal. The
+terminal confirms when you are signed in.
 
-```
-/quit
-```
+(Alternative: run `codex` and choose **Sign in with Device Code**, then `/quit`.
+Do **not** choose "Sign in with ChatGPT": that browser login cannot reach the
+session and fails with `invalid_authorize_client`.)
 
 ## Step 4: Log in to Renku
 
@@ -80,6 +81,8 @@ Continue with the exercises in [EXERCISES.md](EXERCISES.md).
 | `invalid configuration at ...config.toml:N` | Renku defined twice or curly quotes. Re-run the setup script (it backs up and rewrites). |
 | "Can't reach the server from this environment" | You ran the login inside a Codex session (sandboxed). Quit Codex, run it in the plain terminal. |
 | `Invalid parameter: redirect_uri` | Look at `redirect_uri=` in the browser URL; it must be `http://localhost:8484/callback`. Tell the instructor. |
+| `invalid_authorize_client` ("Check that client_id and redirect_uri match...") when signing in to ChatGPT | You chose the browser login ("Sign in with ChatGPT"). Use the device code instead: `codex login --device-auth`. |
+| Device-code page refuses the code | In ChatGPT, open **Settings → Security** and allow device code sign-in for Codex (if offered), then run `codex login --device-auth` again. The code expires after 15 minutes. |
 | Codex usage limit reached | Free-plan limit: wait, or pair with a neighbour. |
 | `codex: command not found` | Open a new terminal (or run `source ~/.bashrc`) and try again. If it persists, re-run the setup script. |
 
