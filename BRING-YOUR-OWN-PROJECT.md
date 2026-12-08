@@ -1,17 +1,17 @@
 # Part 2: Bring your own project to Renku
 
 In this part you ask your agent to set up **your own research project** on
-RenkuLab: your code, your data, and the software your analysis needs, in a
+RenkuLab: your code, your data, and the environment your analysis needs, in a
 session that you and your colleagues can start with one click.
 
 You need a working agent from part 1 (option A or B in the [README](README.md)).
-Plan about 45 minutes.
+Plan about 50 minutes.
 
 ## 1. Gather what you need
 
 - [ ] **Code:** the URL of your Git repository (GitHub or GitLab). A public
       repository is easiest. For a private one, RenkuLab needs access to it:
-      connect your GitHub account in RenkuLab, or ask the instructor.
+      connect your GitHub or GitLab account in RenkuLab.
 - [ ] **Software:** a file in your repository that lists your dependencies
       (see [section 4](#4-bring-your-own-software)). No such file? Start from a
       global Python or R environment and add one later.
@@ -19,7 +19,7 @@ Plan about 45 minutes.
       an existing Renku data connector. Storage that needs a password or key
       (S3, WebDAV, ...) works too, but you add the credentials yourself in the
       RenkuLab UI, never in the chat with the agent.
-- [ ] **Where:** your own namespace, or a group you belong to (e.g. your lab's).
+- [ ] **Where:** your own namespace or a group you belong to (e.g. your lab's).
 
 Do not use confidential data, personal data or anything under an NDA: your
 prompts and the files the agent reads are sent to the agent's provider.
